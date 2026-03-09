@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head-id">Lorem ipsum dolor sit amet.</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <button id="button-id">Click here</button>
+    <script>
+        const heading=document.getElementById("head-id");
+        console.log(heading)
+        console.log(heading.innerText);
+        console.log(heading.innerText="New text written");
+        console.log(heading.style.color="red");
+
+        const buttonfunc=document.getElementById("button-id");
+        // buttonfunc.disabled=true;
+        // buttonfunc.innerText="new text "
+        buttonfunc.addEventListener("click",function(){
+            buttonfunc.disabled=true;
+            buttonfunc.innerText="please wait";
+            document.body.style.backgroundColor="orange";
+            heading.style.color="white";
+        })
+
+        
+    </script>
+</body>
+</html>
