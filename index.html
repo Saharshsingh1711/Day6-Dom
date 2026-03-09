@@ -10,6 +10,8 @@
     <p>Lorem ipsum dolor sit amet.</p>
     <button id="button-id">Click here</button>
     <script>
+        localStorage.setItem("name","john");
+        console.log(localStorage.getItem(name));
         const heading=document.getElementById("head-id");
         console.log(heading)
         console.log(heading.innerText);
@@ -25,7 +27,6 @@
             document.body.style.backgroundColor="orange";
             heading.style.color="white";
         })
-
         
     </script>
 </body>
